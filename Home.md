@@ -52,4 +52,4 @@ To change the job information press the pencil icon on the Jobs screen.
 To remove the job completely press the red bin icon on the Jobs screen.
 
 ## Issues
-If you find any problems, would like any enhancements or would like to contact the developer for any reason please raise an [issue](https://github.com/RobBebb/SeaDays/issues). 
+If you find any problems, would like any enhancements or would like to contact the developer for any reason please create an [issue](https://github.com/RobBebb/SeaDays/issues) or open a [discussion](https://github.com/RobBebb/SeaDays/discussions). 
